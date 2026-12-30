@@ -82,9 +82,9 @@ Minha experiência abrange projetos pessoais e contribuição em OpenSource onde
 
 ### 🔗 [Market Place](https://github.com/Azevd0/MarketPlace)
 
-<sub>Projeto de API do bootcamp do Itaú para criação de sistema com integração com IA e reconhecimento de voz.</sub>
+<sub>Aplicação de registro de clientes e eventos e reserva de acentos, seguindo arquitetura de microsserviços e comunicação assíncrona com Kafka</sub>
 
-`Java` `Spring Boot` `OpenFeign` `MongoDB` `Docker` `Redis` `MySQL`
+`Java` `Spring Boot` `Kafka` `MongoDB` `Docker` `Redis` `MySQL` `Microsserviços`
 
 </td>
 <td width="50%" valign="top">
