@@ -25,9 +25,7 @@
 
 Sou **Desenvolvedor Backend Java** e estudante de **Análise e Desenvolvimento de Sistemas**.
 
-Meu principal foco é o desenvolvimento de aplicações backend e APIs REST utilizando **Java, Spring Boot, JPA/Hibernate e PostgreSQL**.
-
-Minha experiência abrange projetos pessoais e contribuição em OpenSource onde implementei conceitos de **segurança de aplicações, testes automatizados, Docker, e infraestrutura com ambientes Linux e serviços de nuvem**, buscando sempre compreender todo o processo, desde o código até sua execução.
+Meu principal foco é o desenvolvimento de aplicações backend e APIs REST utilizando **Java, Spring Boot, JPA/Hibernate e PostgreSQL**. Em minha trajetória aderi conceitos de arquitetura de microsserviços e comunicação assíncrona com mensageria em projeto, implementação de Domain Driven Design e arquitetura hexagonal. Otimizo meu fluxo de trabalho através de IA generativa, com engenharia de prompt e tomadas de decisão para operações precisas.
 
 </td>
 <td width="42%" valign="top">
